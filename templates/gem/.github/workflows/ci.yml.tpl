@@ -1,6 +1,6 @@
 # This file is synced from hanakai-rb/repo-sync
 
-{{ $ruby_versions := coll.Slice "4.0" "3.4" "3.3" -}}
+{{ $ruby_versions := coll.Slice "4.0" "3.4" "3.3" "4.1.0-preview2" -}}
 {{ $extra_rubies := coll.Slice -}}
 {{ if and .ci .ci.rubies -}}
   {{ range .ci.rubies -}}
