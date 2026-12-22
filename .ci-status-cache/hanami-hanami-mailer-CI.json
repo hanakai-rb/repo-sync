@@ -1,7 +1,7 @@
 {
   "repo": "hanami/hanami-mailer",
   "workflow": "CI",
-  "status": "failure",
-  "url": "https://github.com/hanami/hanami-mailer/actions/runs/50902458337",
-  "timestamp": "2026-12-21T21:29:37Z"
+  "status": "success",
+  "url": "https://github.com/hanami/hanami-mailer/actions/runs/51179633889",
+  "timestamp": "2026-12-22T22:00:16Z"
 }
